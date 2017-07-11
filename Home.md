@@ -6,7 +6,7 @@ This is a project started by the [Lunatics!](http://lunatics.tv) animated series
 
 The proposed architecture is to create a Python app that provides a Qt-based graphical interface via [PySide](https://wiki.qt.io/PySide). This app will provide access to basic TACTIC functionality via its [Client API](http://community.southpawtech.com/tactic-developer_client-api.html). It will also receive context information via [JSON](http://json.org/) interprocess communication from supported applications. Application support will then typically be added by providing a KitCAT plugin for each.
 
-The plugin will collect context information appropriate to the type of application and file to be managed. It will then awaken the KitCAT GUI app (either launch it or simply bring it to the front), load the context for the file to be managed, and transfer control to KitCAT. KitCAT will then query the TACTIC server to check the relationship of the file to the repo, find open tickets/messages on it, etc. KitCAT will then be able to give the artist all of the project-related information about the file to the artist:
+The plugin will collect context information appropriate to the type of application and file to be managed. It will then awaken the KitCAT GUI app (either launch it or simply bring it to the front), load the context for the file to be managed, and transfer control to KitCAT. KitCAT will then query the TACTIC server to check the relationship of the file to the repo, find open tickets/messages on it, etc. KitCAT will then be able to give all of the project-related information about the file to the artist:
 
 * Is the file in the repo?
 * Is the file up-to-date?
