@@ -1,0 +1,23 @@
+There is a pre-made virtual machine for developers that makes getting started on KitCat development very easy. It comes pre-loaded with all of the libraries, tools, and IDEs needed for the project.
+
+The download link for the development virtual machine is below.
+
+Development VM login: lunatics
+
+Development VM PW: lunatics
+
+Development VM OS: Ubuntu Studio 17.04
+
+&nbsp;
+
+Step 1: Install [VMWare Player](https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/12_0) or Workstation (Virtualbox may also work).
+
+Step 2: Install [7zip](http://www.7-zip.org/download.html) or similar application for extracting .7z archives.
+
+Step 3: Download [the TACTIC 4.5 Virtual Machine](http://community.southpawtech.com/sites/all/modules/pubdlcnt/pubdlcnt.php?file=http://54.205.99.138/sites/default/files/download/TACTIC%20-%20Enterprise/TACTIC-4.5.0.v01.zip&nid=9046).
+
+Step 4: Extract the TACTIC Virtual Machine.
+
+Step 5: Download the [KitCat Development Virtual Machine](http://narya.net/download/kitcat/KitCatDevVM.7z).
+
+Step 6: Extract the KitCat Development Virtual Machine
