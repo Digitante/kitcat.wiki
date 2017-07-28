@@ -8,6 +8,15 @@ Development VM PW: lunatics
 
 Development VM OS: Ubuntu Studio 17.04
 
+
+&nbsp;
+
+TACTIC VM root password: south123paw
+
+TACTIC UI in browser - user: admin, password: tactic
+
+TACTIC Windows Samba share - user: apache password: south123paw
+
 &nbsp;
 
 Step 1: Install [VMWare Player](https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/12_0) or Workstation (Virtualbox may also work).
