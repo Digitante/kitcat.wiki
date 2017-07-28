@@ -24,3 +24,5 @@ The GUI client will also be able to pull files from the TACTIC repo, find assign
 In this way, KitCAT will serve a similar function for creative arts projects that a good VCS client does for programming projects.
 
 The focus is on contributing artists. It is assumed that TACTIC _project management_ tasks will be conducted using the web interface, and so they are out-of-scope for KitCAT (at least for now). The idea here is to provide access that appears to be embedded directly in the artists' applications (in fact, the program will run standalone, with only the plugins embedded, but the effect should be similar -- with the additional advantage of keeping a consistent interface across applications). We want to reduce the friction to the point where artists will actually enjoy using KitCAT because it makes their work easier and contribute to a "[flow experience](https://en.wikipedia.org/wiki/Flow_(psychology))" in a team project.
+
+[How to contribute to developing on this project](https://github.com/Digitante/kitcat/wiki/Developers---Getting-Started)
