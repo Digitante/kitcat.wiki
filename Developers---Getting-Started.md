@@ -13,6 +13,8 @@ Development VM OS: Ubuntu Studio 17.04
 
 TACTIC VM root password: south123paw
 
+TACTIC VM OS: Fedora 19
+
 TACTIC UI in browser - user: admin, password: tactic
 
 TACTIC Windows Samba share - user: apache password: south123paw
