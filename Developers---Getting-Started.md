@@ -30,3 +30,9 @@ Step 4: Extract the TACTIC Virtual Machine.
 Step 5: Download the [KitCat Development Virtual Machine](http://narya.net/download/kitcat/KitCatDevVM.7z).
 
 Step 6: Extract the KitCat Development Virtual Machine
+
+Step 7: Start the TACTIC Virtual Machine
+
+Step 8: Obtain the TACTIC Virtual Machine IP address either from your router or by logging in as root (PW is given above) and running 'ifconfig' and looking at the value of 'inet' for the first device listed. It will probably be either 10.0.0.something or 192.168.something.something
+
+Step 9: In a web browser, open this address and login using the TACTIC UI in a browser login given above.
