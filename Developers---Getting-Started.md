@@ -25,7 +25,7 @@ Step 1: Install [VMWare Player](https://my.vmware.com/en/web/vmware/free#desktop
 
 Step 2: Install [7zip](http://www.7-zip.org/download.html) or similar application for extracting .7z archives.
 
-Step 3: Download [the TACTIC 4.5 Virtual Machine]http://community.southpawtech.com/sites/all/modules/pubdlcnt/pubdlcnt.php?file=http://54.205.99.138/sites/default/files/download/TACTIC%20-%20VM/TACTIC_4.5_Fedora_19_VM.zip&nid=9047).
+Step 3: Download [the TACTIC 4.5 Virtual Machine](http://community.southpawtech.com/sites/all/modules/pubdlcnt/pubdlcnt.php?file=http://54.205.99.138/sites/default/files/download/TACTIC%20-%20VM/TACTIC_4.5_Fedora_19_VM.zip&nid=9047).
 
 Step 4: Extract the TACTIC Virtual Machine.
 
