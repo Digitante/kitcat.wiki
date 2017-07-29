@@ -48,3 +48,14 @@ Step 12:  Assuming your ssh key is called "id_rsa" execute the following command
 
 
 Step 13: In the Development VM open a console and run: `cd ~/workspace;git clone git@github.com:Digitante/kitcat.git;`
+
+Step 14: Launch QtCreator from the desktop icon
+
+Step 15: open Tools->Options->Build and Run->Kits->Add; Change Qt Version to 5.7.1; OK
+
+Step 16: open Project (on left)->Add kit->unnamed; select unnamed
+
+Step 17: deslect Shadow Build
+
+
+
