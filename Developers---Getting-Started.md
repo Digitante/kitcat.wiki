@@ -40,3 +40,7 @@ Step 8: Obtain the TACTIC Virtual Machine IP address either from your router or 
 Step 9: In a web browser, open this address and a page requesting you to change the password for admin should appear. If you get a login screen instead use the login and password given above. Otherwise set the password to 'lunatics'
 
 Step 10: Select the Asset Library sample
+
+Step 11: In the Development VM, save your GitHub SSH key to the ~/.ssh directory.
+
+Step 12: In the Development VM open a console and run: `cd ~/workspace;git clone git@github.com:Digitante/kitcat.git;`
