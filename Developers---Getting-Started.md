@@ -44,7 +44,7 @@ Step 10: Select the Asset Library sample
 Step 11: In the Development VM, save your GitHub SSH key to the ~/.ssh directory. In VMWare you can simply drag and drop from the host file manager to the .ssh directory in the guest. You may need to create the ~/.ssh directory in the VM first.
 
 Step 12:  Assuming your ssh key is called "id_rsa" execute the following command:
- 'cd ~/.ssh;chmod og-rwx id_rsa;chmod a-x id_rsa;'
+ `cd ~/.ssh;chmod og-rwx id_rsa;chmod a-x id_rsa;`
 
 
 Step 13: In the Development VM open a console and run: `cd ~/workspace;git clone git@github.com:Digitante/kitcat.git;`
