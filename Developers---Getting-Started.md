@@ -57,5 +57,7 @@ Step 16: open Project (on left)->Add kit->unnamed; select unnamed
 
 Step 17: deslect Shadow Build
 
-[TACTIC 4.5.0 Source](http://community.southpawtech.com/sites/all/modules/pubdlcnt/pubdlcnt.php?file=http://54.205.99.138/sites/default/files/download/TACTIC%20-%20Enterprise/TACTIC-4.5.0.v01.zip&nid=9046)
+## Useful links
+
+[TACTIC 4.5.0 Source Distribution](http://community.southpawtech.com/sites/all/modules/pubdlcnt/pubdlcnt.php?file=http://54.205.99.138/sites/default/files/download/TACTIC%20-%20Enterprise/TACTIC-4.5.0.v01.zip&nid=9046)
 
