@@ -21,6 +21,8 @@ TACTIC Windows Samba share - user: apache password: south123paw
 
 &nbsp;
 
+# Download and install the virtual machines
+
 Step 1: Install [VMWare Player](https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/12_0) or Workstation (Virtualbox may also work).
 
 Step 2: Install [7zip](http://www.7-zip.org/download.html) or similar application for extracting .7z archives.
@@ -33,29 +35,77 @@ Step 5: Download the [KitCat Development Virtual Machine](http://narya.net/downl
 
 Step 6: Extract the KitCat Development Virtual Machine
 
-Step 7: Start the TACTIC Virtual Machine
+# Start TACTIC
 
-Step 8: Obtain the TACTIC Virtual Machine IP address either from your router or by logging in as root (PW is given above) and running 'ifconfig' and looking at the value of 'inet' for the first device listed. It will probably be either 10.0.0.something or 192.168.something.something
+Step 1: Start the TACTIC Virtual Machine
 
-Step 9: In a web browser, open this address and a page requesting you to change the password for admin should appear. If you get a login screen instead use the login and password given above. Otherwise set the password to 'lunatics'
+Step 2: Obtain the TACTIC Virtual Machine IP address either from your router or by logging in as root (PW is given above) and running 'ifconfig' and looking at the value of 'inet' for the first device listed. It will probably be either 10.0.0.something or 192.168.something.something
 
-Step 10: Select the Asset Library sample
+Step 3: In a web browser, open this address and a page requesting you to change the password for admin should appear. If you get a login screen instead use the login and password given above. Otherwise set the password to 'lunatics'
 
-Step 11: In the Development VM, save your GitHub SSH key to the ~/.ssh directory. In VMWare you can simply drag and drop from the host file manager to the .ssh directory in the guest. You may need to create the ~/.ssh directory in the VM first.
+Step 4: Select the Asset Library sample
 
-Step 12:  Assuming your ssh key is called "id_rsa" execute the following command:
- `cd ~/.ssh;chmod og-rwx id_rsa;chmod a-x id_rsa;`
+# Check out the project
 
+Step 1: In the Development VM, save your GitHub SSH key to the ~/.ssh directory. In VMWare you can simply drag and drop from the host file manager to the .ssh directory in the guest. You may need to create the ~/.ssh directory in the VM first.
 
-Step 13: In the Development VM open a console and run: `cd ~/workspace;git clone git@github.com:Digitante/kitcat.git;`
+Step 2:  Assuming your ssh key is called "id_rsa" execute the following command: `cd ~/.ssh;chmod og-rwx id_rsa;chmod a-x id_rsa;`
 
-Step 14: Launch QtCreator from the desktop icon
+Step 3: In the Development VM open a console and run: `cd ~/workspace;git clone git@github.com:Digitante/kitcat.git;`
 
-Step 15: open Tools->Options->Build and Run->Kits->Add; Change Qt Version to 5.7.1; OK
+# Update Eclipse
 
-Step 16: open Project (on left)->Add kit->unnamed; select unnamed
+Eclipse that comes with Ubuntu Studio is not recent enough (not even close) so this must be updated
 
-Step 17: deslect Shadow Build
+Step 1: Open a Terminal Emulator from the Ubuntu menu
+
+Step 2: `sudo apt-add-repository ppa:mmk2410/eclipse-ide-java`
+
+Step 3: `sudo apt-get install eclipse-ide-java`
+
+Step 4: edit the Eclipse desktop icon by right clicking and selecting Properties
+
+Step 5: select the Launch tab and change command to 'eclipse-ide', click [Close]
+
+Step 6: Launch Eclipse from the Desktop icon
+
+Step 7: Click [Next >] in the import wizard twice, accept the licenses, click [Finish], [Install Anyway]
+
+Step 8: [Restart Now]
+
+Step 9: Select /home/lunatics/workspace as the workspace if asked
+
+Step 10: Help->Install New Software
+
+Step 11: Click [Add]
+
+Step 12: PyDev / http://www.pydev.org/updates
+
+Step 13: Select PyDev, click [Next >] twice
+
+Step 14: Agree to licenses
+
+Step 15: [Finish] click [OK] on message about unsigned content
+
+Step 16: Select the only item in the list and click [OK]/[Accept Selected]
+
+Step 17: Click [Yes] to restart Eclipse
+
+Step 18: Preferences->PyDev->Python Interpreters->[Add]
+
+Step 19: python3.5 ; /usr/bin/python3.5, click [OK] twice
+
+Step 20: Select the Forced Builtins tab
+
+Step 21: [New...], PyQt5, [OK]
+
+Step 22: [Apply and Close]
+
+# Import the KitCAT project into Eclipse
+
+Step 1: File->Open Projects from the Filesystem, /home/lunatics/eclipse-workspace/kitcat, [Next >]
+
+If asked, select the python3.5 interpreter and python 3.0-3.5 as the grammar
 
 ## Useful links
 
