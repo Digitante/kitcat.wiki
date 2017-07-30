@@ -107,6 +107,13 @@ Step 1: File->Open Projects from the Filesystem, /home/lunatics/eclipse-workspac
 
 If asked, select the python3.5 interpreter and python 3.0-3.5 as the grammar
 
+# Create a Qt Designer launcher (optional)
+
+Step 1: Right-click the desktop and select Create Launcher
+
+Step 2: name: Qt Designer ; Command: /usr/lib/x86_64-linux-gnu/qt5/bin/designer ; Working Directory: /home/lunatics/kitcat/src/ui
+
+
 ## Useful links
 
 [TACTIC 4.5.0 Source Distribution](http://community.southpawtech.com/sites/all/modules/pubdlcnt/pubdlcnt.php?file=http://54.205.99.138/sites/default/files/download/TACTIC%20-%20Enterprise/TACTIC-4.5.0.v01.zip&nid=9046)
