@@ -117,6 +117,15 @@ Step 1: Right-click the desktop and select Create Launcher
 
 Step 2: name: Qt Designer ; Command: /usr/lib/x86_64-linux-gnu/qt5/bin/designer ; Working Directory: /home/lunatics/kitcat/src/ui
 
+# Time Tracking
+
+If you wish to track your time spent working on this project you can use Charm Time Tracker for this.
+
+If you are using the Development Virtual Machine, Charm is pre-installed and there is a shortcut on the Desktop. Otherwise, download and install Charm Timetracker from https://github.com/KDAB/Charm#Downloads it is available for Linux, Windows, and MacOS.
+
+Once setup and running select File->Import Task Definitions and open the /doc/CharmTaskDefintions.xml file from the project git repository. (Note that when this file is updated with new definitions simply re-run Import Task Definitions with the new file and it will update correctly without deleting your events).
+
+From there you can select tasks from the drop down menu on the bottom of the window and submit monthly reports on time spent by selecting Window->Monthly Time Sheet and printing to a PDF.
 
 ## Useful links
 
