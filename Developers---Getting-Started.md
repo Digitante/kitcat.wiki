@@ -53,6 +53,10 @@ Step 2:  Assuming your ssh key is called "id_rsa" execute the following command:
 
 Step 3: In the Development VM open a console and run: `cd ~/workspace;git clone git@github.com:Digitante/kitcat.git;`
 
+Step 4: `git config --global user.email "your@email.com"`
+
+Step 5: `git config --global user.name "Your Name Here"`
+
 # Update Eclipse
 
 Eclipse that comes with Ubuntu Studio is not recent enough (not even close) so this must be updated
